@@ -1,0 +1,13 @@
+# Local build / review / archive artifacts (excluded from Hostinger public_html)
+_review/
+soip-site-deploy.zip
+assets/Logo FDI/
+assets/hero-industrial-park-v2.webp
+assets/ong-keo-masterplan-nso.jpg
+assets/jsc-trang-bom.webp
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
